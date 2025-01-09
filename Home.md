@@ -30,7 +30,8 @@ a network of relations among:
 ## Short-term goals
 
 * Express Dr. Gruber’s work as a knowledge graph
-* Designing a workflow to transform his relational tables into graph data
+* Designing a workflow to transform his relational tables into graph
+  data using [SPARQL Anything](https://sparql-anything.cc)
 * Interlink this graph with other relevant scholarly knowledge graphs
 * Refine the data model by creating a Web-based publication with
   interactive visualizations and a hypertext presentation of
