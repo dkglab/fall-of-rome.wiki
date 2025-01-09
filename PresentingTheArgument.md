@@ -12,17 +12,13 @@ and captions alone.
 Map showing spatial distribution by [[ceramic
 class|SiteData#material-culture-data]]:
 
-[[https://github.com/dkglab/fall-of-rome/blob/main/wiki/img/spatial-distribution-of-ceramics.png|
-alt=Distribution of four late Roman ceramic classes by region]]
+[[https://github.com/dkglab/fall-of-rome/blob/main/wiki/img/spatial-distribution-of-ceramics.png|alt=Distribution of four late Roman ceramic classes by region]]
 
 Tables are organized by [[site type|SiteData#type-concept-data]]:
 
-[[https://github.com/dkglab/fall-of-rome/blob/main/wiki/img/ars-import-horizons.png|
-alt=ARS import horizons at different site types, raw totals and
-percentages of sites with any late fine ware.]]
+[[https://github.com/dkglab/fall-of-rome/blob/main/wiki/img/ars-import-horizons.png|alt=ARS import horizons at different site types, raw totals and percentages of sites with any late fine ware.]]
 
-[[https://github.com/dkglab/fall-of-rome/blob/main/wiki/img/rates-of-ars-imports.png|
-alt=Changing rates of ARS imports at different site types]]
+[[https://github.com/dkglab/fall-of-rome/blob/main/wiki/img/rates-of-ars-imports.png|alt=Changing rates of ARS imports at different site types]]
 
 ## Hypertext
 
