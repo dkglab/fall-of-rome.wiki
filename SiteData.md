@@ -3,7 +3,7 @@
 A relational database of 4,833 [[archaeological
 sites|ArchaeologicalSite]].
 
-See [/data/located-sites](/data/located-sites) for CSV data
+See <https://github.com/dkglab/fall-of-rome/tree/main/data/located-sites> for CSV data
 representing the [located sites](#location-data).
 
 The data is quite heterogeneous.
