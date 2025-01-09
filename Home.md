@@ -16,7 +16,7 @@ a way that acknowledges them as constraints.
 ## The data
 
 For his dissertation Dr. Gruber compiled a [[MetaSource]] from
-archaeological data to build an [[argument]|[TheArgument]] about
+archaeological data to build an [[argument|TheArgument]] about
 Rome’s fall in Spain and Portugal.
 
 Our project will convert [[this data|TheData]] into a knowledge graph,
