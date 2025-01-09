@@ -2,7 +2,7 @@
 
 A database of archaeological features existing at different sites.
 
-These are not [[sites]|SiteData]] themselves, but rather represent
+These are not [[sites|SiteData]] themselves, but rather represent
 parts of sites or activities carried out at them. Some of the most
 common examples are pressing facilities, fish sauce production vats,
 and bath houses. Coin hoards and destruction contexts are also treated
