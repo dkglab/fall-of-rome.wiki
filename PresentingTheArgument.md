@@ -2,7 +2,7 @@
 
 ## Figures, maps, and tables
 
-[[The archaeological data]|TheData]] will be presented in tables,
+[[The archaeological data|TheData]] will be presented in tables,
 maps, and figures.
 
 These should allow the reader most interested in the quantitative and
