@@ -15,12 +15,12 @@ a way that acknowledges them as constraints.
 
 ## The data
 
-For his dissertation Dr. Gruber compiled a relational database of
-4,833 archaeological sites to build an argument about Rome’s fall in
-Spain and Portugal.
+For his dissertation Dr. Gruber compiled a [[MetaSource]] from
+archaeological data to build an [[argument]|[TheArgument]] about
+Rome’s fall in Spain and Portugal.
 
-Our project will convert this data into a knowledge graph, a network
-of relations among entities:
+Our project will convert [[this data|TheData]] into a knowledge graph,
+a network of relations among:
 
 * archaeological sites
 * artifacts
@@ -35,6 +35,8 @@ of relations among entities:
 * Refine the data model by creating a Web-based publication with
   interactive visualizations and a hypertext presentation of
   Dr. Gruber’s argument
+  
+For more on the latter, see [[PresentingTheArgument]].
 
 ## Longer-term goals
 
