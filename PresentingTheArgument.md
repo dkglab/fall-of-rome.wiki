@@ -9,6 +9,8 @@ These should allow the reader most interested in the quantitative and
 spatial elements to understand the argument mainly through the figures
 and captions alone.
 
+[[https://github.com/dkglab/fall-of-rome/blob/main/wiki/img/spatial-distribution-of-ceramics.png|alt=Distribution of four late Roman ceramic classes by region]]
+
 ## Hypertext
 
 The body of the hypertext should:
