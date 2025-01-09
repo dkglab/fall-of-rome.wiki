@@ -1,7 +1,7 @@
 # Material culture data
 
 A database of all the datable material culture found at all
-[[sites]|[SiteData]].
+[[sites|SiteData]].
 
 In this database, the main entity is not the site, but rather the
 piece of material culture.
