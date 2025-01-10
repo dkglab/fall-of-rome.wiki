@@ -15,9 +15,9 @@ Map showing spatial distribution by [[ceramic class|SiteData#material-culture-da
 
 Tables organized by [[site type|SiteData#type-concept-data]]:
 
-[[https://github.com/dkglab/fall-of-rome/blob/main/wiki/img/ars-import-horizons.png|alt=ARS import horizons at different site types, raw totals and percentages of sites with any late fine ware.]]
+![ARS import horizons at different site types, raw totals and percentages of sites with any late fine ware](https://github.com/dkglab/fall-of-rome/blob/main/wiki/img/ars-import-horizons.png)
 
-[[https://github.com/dkglab/fall-of-rome/blob/main/wiki/img/rates-of-ars-imports.png|alt=Changing rates of ARS imports at different site types]]
+![Changing rates of ARS imports at different site types](https://github.com/dkglab/fall-of-rome/blob/main/wiki/img/rates-of-ars-imports.png)
 
 ## Hypertext
 

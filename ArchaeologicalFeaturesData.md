@@ -9,7 +9,7 @@ and bath houses. Coin hoards and destruction contexts are also treated
 as features. “Burn layers” are destruction contexts, in which
 archaeology has revealed rapid destruction by fire.
 
-[[https://github.com/dkglab/fall-of-rome/blob/main/wiki/img/dated-material-indices.png|alt=Summary of eight primary dated material indices in Roman Spain]]
+![Summary of eight primary dated material indices in Roman Spain](https://github.com/dkglab/fall-of-rome/blob/main/wiki/img/dated-material-indices.png)
 
 The key characteristic of a feature in is that it is something that is
 *archaeologically datable beyond its mere definition*; a coin of
