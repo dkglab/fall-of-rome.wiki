@@ -11,7 +11,7 @@ and captions alone.
 
 Map showing spatial distribution by [[ceramic class|SiteData#material-culture-data]]:
 
-[[https://github.com/dkglab/fall-of-rome/blob/main/wiki/img/spatial-distribution-of-ceramics.png|alt=Distribution of four late Roman ceramic classes by region]]
+![Distribution of four late Roman ceramic classes by region](https://github.com/dkglab/fall-of-rome/blob/main/wiki/img/spatial-distribution-of-ceramics.png)
 
 Tables organized by [[site type|SiteData#type-concept-data]]:
 
