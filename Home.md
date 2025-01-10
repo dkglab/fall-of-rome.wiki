@@ -37,7 +37,8 @@ a network of relations among:
   interactive visualizations and a hypertext presentation of
   Dr. Gruber’s argument
   
-For more on the latter, see [[PresentingTheArgument]].
+For more on the latter, see [[PresentingTheArgument]] and
+[[Architecture]].
 
 ## Longer-term goals
 
