@@ -31,7 +31,7 @@ a network of relations among:
 
 * Express Dr. Gruber’s work as a knowledge graph
 * Designing a workflow to transform his relational tables into graph
-  data using [SPARQL Anything](https://sparql-anything.cc)
+  data
 * Interlink this graph with other relevant scholarly knowledge graphs
 * Refine the data model by creating a Web-based publication with
   interactive visualizations and a hypertext presentation of
@@ -39,6 +39,8 @@ a network of relations among:
   
 For more on the latter, see [[PresentingTheArgument]] and
 [[Architecture]].
+
+See the [[Tools]] we plan to use.
 
 ## Longer-term goals
 
