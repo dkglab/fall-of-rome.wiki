@@ -6,7 +6,7 @@ Proposed system architecture:
   via HTTP GET
 * Meta-source links out to other HTTP-accessible RDF resources hosted
   elsewhere, e.g. Pleiades, Wikidata, library catalogs, etc.
-* Article with interactive figures (see [[PresesentingTheArgument]])
+* Article with interactive figures (see [[PresentingTheArgument]])
   implemented as an HTML + CSS + JS +
   [WASM](https://en.wikipedia.org/wiki/WebAssembly) application
 * RDF data is downloaded to the browser and queried locally using
