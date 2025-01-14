@@ -1,7 +1,6 @@
 # Archaeological site data
 
-A relational database of 4,833 [[archaeological
-sites|ArchaeologicalSite]].
+A relational database of 4,833 [[archaeological sites|ArchaeologicalSite]].
 
 See [/data/located-sites](https://github.com/dkglab/fall-of-rome/tree/main/data/located-sites) for CSV data
 representing the [located sites](#location-data).
