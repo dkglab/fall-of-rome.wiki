@@ -1,7 +1,27 @@
 # Tools
 
+## Knowledge graph construction
+
 * [SPARQL Anything](https://sparql-anything.cc)
-* [Oxigraph](https://github.com/oxigraph/oxigraph#readme)
+  transforming various data formats to RDF via SPARQL CONSTRUCT queries
 * [Apache Jena](https://jena.apache.org)
-* [MapLibre GL JS](https://maplibre.org)
+  framework and CLI tools for working with RDF/OWL
+
+Possibly:
+
+* [MarkItDown](https://github.com/microsoft/markitdown)
+  conversion of various file formats (e.g. PDF) to Markdown
+* [Ontogen](https://ontogen.io)
+  RDF version control
+
+## Interactive figures
+
+* [Oxigraph](https://github.com/oxigraph/oxigraph#readme)
+  SPARQL-queryable graph database embeddable in a web page via WASM
+
+### Maps
+
 * [PMTiles](https://protomaps.com)
+  cheaply hostable archive format for map tile data
+* [MapLibre GL JS](https://maplibre.org)
+  TypeScript library for publishing maps
