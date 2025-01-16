@@ -6,6 +6,8 @@
   transforming various data formats to RDF via SPARQL CONSTRUCT queries
 * [Apache Jena](https://jena.apache.org)
   framework and CLI tools for working with RDF/OWL
+* [OpenRefine](https://openrefine.org)
+  data cleaning and reconciliation tool
 
 Possibly:
 
