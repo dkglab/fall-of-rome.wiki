@@ -15,7 +15,8 @@ Possibly:
   conversion of various file formats (e.g. PDF) to Markdown
 * [Ontogen](https://ontogen.io)
   RDF version control
-
+* [Snowman](https://github.com/glaciers-in-archives/snowman)
+  SPARQL-based static site generator
 ## Interactive figures
 
 * [Oxigraph](https://github.com/oxigraph/oxigraph#readme)
