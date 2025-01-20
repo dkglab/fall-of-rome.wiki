@@ -9,9 +9,13 @@ These should allow the reader most interested in the quantitative and
 spatial elements to understand the argument mainly through the figures
 and captions alone.
 
+### Maps
+
 Map showing spatial distribution by [[ceramic class|SiteData#material-culture-data]]:
 
 ![Distribution of four late Roman ceramic classes by region](https://github.com/dkglab/fall-of-rome/blob/main/wiki/img/spatial-distribution-of-ceramics.png)
+
+### Tables
 
 Tables organized by [[site type|SiteData#type-concept-data]]:
 
