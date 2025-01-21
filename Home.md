@@ -40,6 +40,9 @@ a network of relations among:
 For more on the latter, see [[PresentingTheArgument]] and
 [[Architecture]].
 
+We translate these goals into *stories* and *tasks* by playing the
+[[PlanningGame]].
+
 See the [[Tools]] we plan to use.
 
 ## Longer-term goals
