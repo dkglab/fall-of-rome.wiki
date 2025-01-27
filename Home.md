@@ -23,10 +23,13 @@ Our project will convert [[this data|TheData]] into a knowledge graph,
 a network of relations among:
 
 * [[archaeological sites|ArchaeologicalSite]]
-* archaeological features and artifacts
-* arguments
-* concepts, such as types of [[AfricanRedSlipWare]]
+* types of [[material culture|MaterialCultureData]] such as
+  [[AfricanRedSlipWare]]
 * [[places|Places]]
+* [[archaeological features|ArchaeologicalFeaturesData]], such as bath
+  houses or burn layers
+* bibliographic data
+* scholarly arguments?
 
 ## Short-term goals
 
