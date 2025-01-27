@@ -12,7 +12,7 @@ substitution of analogous Spanish products.
   Ware](https://en.wikipedia.org/wiki/African_red_slip_ware) at
   Wikipedia
 * [List of common forms of African red slip
-  ware](https://en.wikipedia.org/wiki/African_red_slip_ware) at
+  ware](https://en.wikipedia.org/wiki/List_of_common_forms_of_African_red_slip_ware) at
   Wikipedia
 * [North African red-slipped
   ware](https://potsherd.net/atlas/Ware/NARS) at Potsherd
