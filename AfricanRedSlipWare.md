@@ -22,3 +22,4 @@ substitution of analogous Spanish products.
 * [African
   Red-Slip](https://classics.uc.edu/troy/grbpottery/html/ars.html) in
   *Greek, Roman and Byzantine Pottery at Ilion (Troia)*
+* [ARS3D](https://ars3d.rgzm.de) high-res 3D scans of ARS artifacts
