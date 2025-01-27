@@ -22,10 +22,11 @@ Rome’s fall in Spain and Portugal.
 Our project will convert [[this data|TheData]] into a knowledge graph,
 a network of relations among:
 
-* archaeological sites
-* artifacts
+* [[archaeological sites|ArchaeologicalSite]]
+* archaeological features and artifacts
 * arguments
-* concepts
+* concepts, such as types of [[AfricanRedSlipWare]]
+* [[places|Places]]
 
 ## Short-term goals
 
