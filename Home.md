@@ -19,7 +19,7 @@ For his dissertation Dr. Gruber compiled a [[MetaSource]] from
 archaeological data to build an [[argument|TheArgument]] about
 Rome’s fall in Spain and Portugal.
 
-Our project will convert [[this data|TheData]] into a knowledge graph,
+Our project is converting [[this data|TheData]] into a knowledge graph,
 a network of relations among:
 
 * [[archaeological sites|ArchaeologicalSite]]
@@ -30,6 +30,8 @@ a network of relations among:
   houses or burn layers
 * bibliographic data
 * scholarly arguments?
+
+Read about the [[data processing pipeline|DataPipeline]].
 
 ## Short-term goals
 
