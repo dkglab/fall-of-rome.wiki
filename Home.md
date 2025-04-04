@@ -31,7 +31,7 @@ a network of relations among:
 * bibliographic data
 * scholarly arguments?
 
-Read about the [[data processing pipeline|DataPipeline]].
+Read about the [[data processing pipeline|Data Pipeline]].
 
 ## Short-term goals
 
