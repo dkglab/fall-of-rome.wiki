@@ -1,0 +1,1 @@
+[SPARQL Anything](https://sparql-anything.cc) is a toolkit for transforming various data formats to RDF via SPARQL CONSTRUCT queries.
