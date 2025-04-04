@@ -2,8 +2,7 @@
 
 ## Knowledge graph construction
 
-* [SPARQL Anything](https://sparql-anything.cc)
-  transforming various data formats to RDF via SPARQL CONSTRUCT queries
+* [[SPARQL Anything]]
 * [Apache Jena](https://jena.apache.org)
   framework and CLI tools for working with RDF/OWL
 * [OpenRefine](https://openrefine.org)
