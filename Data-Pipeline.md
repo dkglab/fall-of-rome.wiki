@@ -8,7 +8,7 @@ flowchart TD
     CTN(["Count concepts using SPARQL"])
     click CTN "https://github.com/dkglab/fall-of-rome/blob/main/queries/count/ceramic-types.rq"
     CTSH(["Validate concepts using SHACL"])
-    click CTSH "https://github.com/dkglab/fall-of-rome/blob/main/shapes/ceramic-types.rq"
+    click CTSH "https://github.com/dkglab/fall-of-rome/blob/main/shapes/ceramic-types.ttl"
 
     STCSV["Site types CSV"]
     click STCSV href "https://github.com/dkglab/fall-of-rome/tree/main/data/site-types"
@@ -18,7 +18,7 @@ flowchart TD
     STN(["Count concepts using SPARQL"])
     click STN "https://github.com/dkglab/fall-of-rome/blob/main/queries/count/site-types.rq"
     STSH(["Validate concepts using SHACL"])
-    click STSH "https://github.com/dkglab/fall-of-rome/blob/main/shapes/site-types.rq"
+    click STSH "https://github.com/dkglab/fall-of-rome/blob/main/shapes/site-types.ttl"
 
     CSV["Archaeological sites CSV"]
     click CSV href "https://github.com/dkglab/fall-of-rome/tree/main/data/located-sites"
@@ -28,7 +28,7 @@ flowchart TD
     N(["Count sites using SPARQL"])
     click N "https://github.com/dkglab/fall-of-rome/blob/main/queries/count/located-sites.rq"
     SH(["Validate sites using SHACL"])
-    click SH "https://github.com/dkglab/fall-of-rome/blob/main/shapes/located-sites.rq"
+    click SH "https://github.com/dkglab/fall-of-rome/blob/main/shapes/located-sites.ttl"
 
     MUCSV["Municipalities CSV"]
     click MUCSV href "https://github.com/dkglab/fall-of-rome/tree/main/data/municipalities"
@@ -40,7 +40,7 @@ flowchart TD
     MUN(["Count places using SPARQL"])
     click MUN "https://github.com/dkglab/fall-of-rome/blob/main/queries/count/municipalities.rq"
     MUSH(["Validate places using SHACL"])
-    click MUSH "https://github.com/dkglab/fall-of-rome/blob/main/shapes/municipalities.rq"
+    click MUSH "https://github.com/dkglab/fall-of-rome/blob/main/shapes/municipalities.ttl"
 
     RPCSV["Roman provinces CSV"]
     click RPCSV href "https://github.com/dkglab/fall-of-rome/tree/main/data/roman-provinces"
@@ -52,7 +52,7 @@ flowchart TD
     RPN(["Count places using SPARQL"])
     click RPN "https://github.com/dkglab/fall-of-rome/blob/main/queries/count/roman-provinces.rq"
     RPSH(["Validate places using SHACL"])
-    click RPSH "https://github.com/dkglab/fall-of-rome/blob/main/shapes/roman-provinces.rq"
+    click RPSH "https://github.com/dkglab/fall-of-rome/blob/main/shapes/roman-provinces.ttl"
 
     ARCSV["Analytic regions CSV"]
     click ARCSV href "https://github.com/dkglab/fall-of-rome/tree/main/data/analytic-regions"
@@ -64,7 +64,7 @@ flowchart TD
     ARN(["Count features using SPARQL"])
     click ARN "https://github.com/dkglab/fall-of-rome/blob/main/queries/count/analytic-regions.rq"
     ARSH(["Validate features using SHACL"])
-    click ARSH "https://github.com/dkglab/fall-of-rome/blob/main/shapes/analytic-regions.rq"
+    click ARSH "https://github.com/dkglab/fall-of-rome/blob/main/shapes/analytic-regions.ttl"
 
  
     CTCSV --> CTQ
