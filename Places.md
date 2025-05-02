@@ -36,11 +36,20 @@ Names of these units are values in the `Municipality` column in the site CSV dat
 
 [Wikidata
   query](https://query.wikidata.org/#SELECT%20%3Fitem%20%3FitemLabel%0AWHERE%0A%7B%0A%20%20%3Fitem%20wdt%3AP31%20wd%3AQ2074737%20.%20%23%20municipalities%20of%20Spain%0A%20%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22es%2Cmul%22.%20%7D%20%23%20Spanish%20labels%0A%7D%0AORDER%20BY%20%3FitemLabel)
-  for municipalities of Spain
+  for the municipalities of Spain
 
 [Wikidata
   query](https://query.wikidata.org/#SELECT%20%3Fitem%20%3FitemLabel%0AWHERE%0A%7B%0A%20%20%3Fitem%20wdt%3AP31%20wd%3AQ13217644%20.%20%23%20municipalities%20of%20Portugal%0A%20%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22pt%2Cmul%22.%20%7D%20%23%20Portuguese%20labels%0A%7D%0AORDER%20BY%20%3FitemLabel)
-  for municipalities of Portugal
+  for the municipalities of Portugal
+
+
+### Building digital gazetteers through [entity reconciliation in OpenRefine](https://openrefine.org/docs/manual/reconciling). 
+
+One of the most perplexing challenges encountered in this aspect of the project was dealing with entities in the source data  (provided by Dr. Gruber) within the municipalities column that did not correspond to true municipalities. Out of 1,836 unique municipalities entities in the dataset, over 530 were non-municipality-place entities. These varied widely and included human settlements, civil parishes, cities, electoral districts, historical neighborhoods, towns, historical regions, former provinces, localities, concejo (the Spanish word for council), heritage sites, villages, and more. To preserve the integrity of the source data, these were reconciled with Wikidata, [Virtual International Authority Files (VIAF)](https://viaf.org/en), and GeoNames they were using OpenRefine. In the future, it might be beneficial to rename the "municipality" column to reflect the presence of non-municipality entities.
+
+While entities from [Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page) generally aligned well with the source data, there were a considerable number of false matches arising from the occurrence of identical Spanish place names in other countries, particularly in former Spanish colonies like Mexico, Brazil and the Philippines. This issue of duplicate toponyms necessitated manual inspection and matching. Additionally, the source data featured exonyms and variant spellings of place names, which also required manual matching, often utilizing archeological site geocoordinates for disambiguation. 
+
+[GeoNames](https://www.geonames.org/) was anticipated to be an excellent reconciliation source. However, due to the presence of varying levels of administrative divisions in the data, there was a fair bit of manual matching to do. In the case of [Spanish](https://www.geonames.org/search.html?q=ADM2&country=ES) and [Portuguese municipalities](https://www.geonames.org/search.html?q=ADM2&country=PT), all are classified as ADM2 (second-order administrative division) in GeoNames. The VIAF matching process (using the Geographic Names Authority File) was aided by using Wikidata IDs matched in the first reconciliation step, allowed for a more streamlined process as the reconciliation process. Despite this, the method was more prone to errors compared to the other two data sources (i.e., Wikidata and GeoNames) and ultimately was the least successful of the three. 
 
 ## Analytic regions
 
