@@ -51,6 +51,32 @@ While entities from [Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page)
 
 [GeoNames](https://www.geonames.org/) was anticipated to be an excellent reconciliation source. However, due to the presence of varying levels of administrative divisions in the data, there was a fair bit of manual matching to do. In the case of [Spanish](https://www.geonames.org/search.html?q=ADM2&country=ES) and [Portuguese municipalities](https://www.geonames.org/search.html?q=ADM2&country=PT), all are classified as ADM2 (second-order administrative division) in GeoNames. The VIAF matching process (using the Geographic Names Authority File) was aided by using Wikidata IDs matched in the first reconciliation step, allowed for a more streamlined process as the reconciliation process. Despite this, the method was more prone to errors compared to the other two data sources (i.e., Wikidata and GeoNames) and ultimately was the least successful of the three. 
 
+#### Extracting Description from Wikidata 
+Most Wikidata entities have a description field—a short, descriptive phrase, as shown below, that clarifies what the item is. We wanted to display this on each municipality page, so we explored two different approaches for extracting the description field.
+
+<img src="https://github.com/user-attachments/assets/37647ca6-e0fc-4a5a-ae8f-0564ac2e74c0" width="600">
+
+1. Direct API Requests with JSON Parsing
+
+The more effective approach involved using the Wikidata API (wbgetentities) to retrieve structured data in JSON format. This method returned the full entity metadata, including the description field, along with labels and aliases for a given Qid. I used scripts to parse these JSON responses and extract the relevant descriptions for use in the gazetteer. This was particularly useful for enhancing human readability and aiding manual review during reconciliation.
+
+Using the GREL (General Refine Expression Language)
+'https://www.wikidata.org/w/api.php?action=wbgetentities&props=descriptions&languages=en&ids=' + value + '&format=json' 
+
+<img src="https://github.com/user-attachments/assets/a224b87d-e32d-45cb-8893-5161202dbb9e" width="600">
+
+And extracted the description using row.cells["description_json"].value.parseJson().entities[row.cells["municipality_wiki_id"].value].descriptions.en.value
+
+2. Wikidata Query Service (SPARQL) is a better option (Recommended by Prof. Shaw)
+
+[Directly, filtering by language if necessary](https://query.wikidata.org/#PREFIX%20rdfs%3A%20%3Chttp%3A%2F%2Fwww.w3.org%2F2000%2F01%2Frdf-schema%23%3E%0APREFIX%20schema%3A%20%3Chttp%3A%2F%2Fschema.org%2F%3E%0A%0ASELECT%20%3Fitem%20%3FitemLabel%20%3FitemDescription%0AWHERE%0A%7B%0A%20%20wd%3AQ52636%20rdfs%3Alabel%20%3FitemLabel%20%3B%20schema%3Adescription%20%3FitemDescription%20.%0A%20%20FILTER%28LANG%28%3FitemLabel%29%20%3D%20%22en%22%29%0A%20%20FILTER%28LANG%28%3FitemDescription%29%20%3D%20%22en%22%29%0A%7D)
+
+<img src="https://github.com/user-attachments/assets/80f760f6-a95b-4207-a966-06e74bd71b06" width="600">
+
+Or [Using the label service:](https://query.wikidata.org/#SELECT%20%3Fitem%20%3FitemLabel%20%3FitemDescription%0AWHERE%0A%7B%0A%20%20BIND%20%28wd%3AQ52636%20AS%20%3Fitem%29%0A%20%20%23%20Get%20the%20default%20label%20and%20desc%20for%20all%20languages%2C%20then%20English%20as%20fallback%20%0A%20%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22mul%2Cen%22.%20%7D%0A%7D)
+
+<img src="https://github.com/user-attachments/assets/1fe62b01-3c73-4a67-8bef-63e4ad10adcf" width="600">
+
 ## Analytic regions
 
 Names of these regions are values in the `New Regions` column in the site CSV data:
