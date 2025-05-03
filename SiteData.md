@@ -59,6 +59,11 @@ as, in those cases (like the coins, or types of ARS, or ceramic import
 horizons) when they represent a chronological sequence of find types,
 to map shifting distributions over time.
 
+## Future work
+- Efficiency. This data pulls together a lot of different data from different parts of the knowledge graph (municipalities, site types, artifacts). Currently we don't have the labels for the site types -- once they were added in, the query took over half an hour to run.
+- Relating artifact types to ceramic data. We currently have data for some types of ceramics, but not for every type of artifact. We would likely need to write a conditional that matches all the artifact types found at the site to the ceramic types we already have data for in order to not have these display twice.
+- Matching geographic data. Many sites are missing a latitude and longitude, but even some sites with geographic points are not linked to a municipality or town. Since we have polygons for administrative regions, could we link sites whose geography falls within those regions to them?
+
 ## Unstructured data
 
 Dr. Gruber used the notes section
