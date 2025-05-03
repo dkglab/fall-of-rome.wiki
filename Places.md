@@ -105,3 +105,6 @@ Names of these regions are values in the `New Regions` column in the site CSV da
 * Northern Coast (2)
 * Northern façade (1)
 * Tarraconensis coast (1)
+
+## Future work
+- Programmatically creating snapshots of the geometry of each place in order to display a map image of each region on its page. 
