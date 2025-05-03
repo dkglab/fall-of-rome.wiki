@@ -77,6 +77,10 @@ Or [Using the label service:](https://query.wikidata.org/#SELECT%20%3Fitem%20%3F
 
 <img src="https://github.com/user-attachments/assets/1fe62b01-3c73-4a67-8bef-63e4ad10adcf" width="600">
 
+####Present-day geometry with geoBoundaries
+
+Currently, we are using geoJSON files courtesy of [geoBoundaries](https://www.geoboundaries.org/) to define the polygons on a map for each present-day administrative region. However, there have been some challenges in using these geometries. There are no independent IDs in the data, meaning that the polygons need to be matched by name. There is also inconsistent use of diacritics in the names themselves -- the files for Spanish regions use them while the files for Portuguese regions do not. geoJSON also does not work well with SPARQL currently, so the files have to be translated to the WKTliteral format. 
+
 ## Analytic regions
 
 Names of these regions are values in the `New Regions` column in the site CSV data:
